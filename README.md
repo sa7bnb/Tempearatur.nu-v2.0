@@ -155,29 +155,15 @@ Hela genomgången med bilder finns i **[användarmanualen (PDF)](Manual.pdf)**.
 | Håll minst 5 s och släpp | Alla inställningar raderas. PIN och MAC behålls. |
 | Håll minst 15 s | Hård återställning: allt raderas och enheten får ny slumpad PIN och MAC. |
 
-Kortet har ingen lysdiod som kvitterar, så räkna sekunderna med lite marginal. Efter en hård återställning uppträder givaren som en helt ny enhet, både mot temperatur.nu och mot routern, och nätverksnamnet **Temperatur-XXXXXX** får nya tecken. Båda återställningarna finns även som knappar under fliken *Underhåll*.
+Räkna sekunderna med lite marginal. Efter en hård återställning uppträder givaren som en helt ny enhet, både mot temperatur.nu och mot routern, och nätverksnamnet **Temperatur-XXXXXX** får nya tecken. Båda återställningarna finns även som knappar under fliken *Underhåll*.
 
 <p align="center">
   <img src="images/05-underhall.png" width="270" alt="Underhåll">
 </p>
 
-## Statuslampa (valfri)
-
-XIAO ESP32C3 har ingen lysdiod som programmet kan styra, så firmwaren levereras med lampan avstängd (`LED_PIN -1`). Kopplar du in en egen lysdiod med motstånd på en ledig pinne och anger den i `LED_PIN` visar den:
-
-| LED | Betydelse |
-|---|---|
-| Blinkar två gånger per sekund | Accesspunkt, väntar på wifi-inställning |
-| Blinkar långsamt vid start | Ansluter till sparat wifi |
-| Kort blink | En rapport skickas |
-| Snabb blink, sedan fast sken | RESET-knappen hålls in. Fast sken betyder att 5 s har gått. |
-| Släckt | Normal drift |
-
 ## Tack
 
 Rapporteringsprotokollet med PIN följer [Temperatur.nu Reporter v2.5](https://www.temperatur.nu/), vars ESP32-C3-version var utgångspunkten för det här projektet.
-
-Föregångaren för ESP32-C3 Super Mini finns kvar i [sa7bnb/Temperatur.nu-logger](https://github.com/sa7bnb/Temperatur.nu-logger).
 
 ---
 
