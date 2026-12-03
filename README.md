@@ -164,6 +164,7 @@ Räkna sekunderna med lite marginal. Efter en hård återställning uppträder g
 ## Tack
 
 Rapporteringsprotokollet med PIN följer [Temperatur.nu Reporter v2.5](https://www.temperatur.nu/), vars ESP32-C3-version var utgångspunkten för det här projektet.
+Borrjiggen ([`Borrjigg.stl`](Borrjigg.stl)) är ritad av [DeepDiverDude](https://makerworld.com/sv/@deepdiverdude) på MakerWorld.
 
 ---
 
