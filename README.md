@@ -11,6 +11,12 @@ Utvecklad av **A. Isaksson, SA7BNB** — 2026
   <img src="images/03-oversikt.png" width="230" alt="Konfigurationssidan, översikt">
 </p>
 
+<p align="center">
+  <a href="Min%20Enhet.jpg"><img src="Min%20Enhet.jpg" width="480" alt="Färdigbyggd enhet"></a>
+  <br>
+  <em>Färdigbyggd enhet</em>
+</p>
+
 > *English: Wi-Fi temperature logger for the Swedish weather site temperatur.nu, built on a Seeed Studio XIAO ESP32C3 with one or two DS18B20 sensors. No display; setup and configuration are done in the browser. Documentation is in Swedish.*
 
 ## Ladda ner
@@ -24,6 +30,7 @@ Utvecklad av **A. Isaksson, SA7BNB** — 2026
 | [`BOM_…V2.0_2026-12-03.csv`](BOM_XIAO-ESP32-C5-TEMPERATUR.NU-V2.0_2026-12-03.csv) | Komponentlista för kretskortet |
 | [`PickAndPlace_…V2.0_2026-12-03.csv`](PickAndPlace_PCB_XIAO-ESP32-C5-TEMPERATUR.NU-V2.0_2026-12-03.csv) | Placeringsfil för maskinmontering |
 | [`2D.png`](2D.png), [`3D.png`](3D.png) | Kretskortet i 2D och 3D |
+| [`Min Enhet.jpg`](Min%20Enhet.jpg) | Foto på en färdigbyggd enhet |
 | [`Borrjigg.stl`](Borrjigg.stl) | 3D-utskrivbar borrjigg för USB-C-hålet i lådan |
 
 Hämta allt på en gång med **Code → Download ZIP** uppe till höger.
